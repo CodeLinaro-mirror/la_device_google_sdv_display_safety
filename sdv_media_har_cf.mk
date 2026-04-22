@@ -25,9 +25,6 @@ PRODUCT_PRODUCT_PROPERTIES += \
 PRODUCT_SYSTEM_PROPERTIES += \
      persist.product.harplatform.safetymonitor = "127.0.0.1"
 
-# TODO: b/411429498 - Revert the RPC network interface to sdv_rpc.
-SDV_RPC_INTERFACE ?= eth1
-
 # Sets the name of the product.
 PRODUCT_NAME := sdv_media_har_cf
 
