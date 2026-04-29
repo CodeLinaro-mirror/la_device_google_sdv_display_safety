@@ -34,5 +34,5 @@ PRODUCT_DEVICE := sdv_har_cf
 # Set HAR_USE_APEX to false to install Harry without using an APEX
 HAR_USE_APEX := true
 
-$(call inherit-product, device/google/sdv/sdv_media_cf/sdv_media_cf.mk)
+$(call inherit-product, device/google/sdv/aosp_cf_x86_64_sdv_media/aosp_cf_x86_64_sdv_media.mk)
 $(call inherit-product, device/google/sdv_display_safety/sdv_harry_common.mk)

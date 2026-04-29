@@ -16,7 +16,7 @@
 
 LOCAL_ANDROIDBOOT_INIT_RC ?= /system/etc/init/hw/init.sdv_har.rc
 
-include device/google/sdv/sdv_media_cf/BoardConfig.mk
+include device/google/sdv/aosp_cf_x86_64_sdv_media/BoardConfig.mk
 
 # The sdv media har system consumes more space, this line increases the reserved space for dynamic
 # partition metadata by 256MiB
