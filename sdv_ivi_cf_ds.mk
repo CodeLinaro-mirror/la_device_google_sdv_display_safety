@@ -17,10 +17,11 @@
 TARGET_BOARD_INFO_FILE := device/google/sdv_display_safety/auto_ds/android-info.txt
 
 # Include Display Safety packages and configs
-$(call inherit-product, vendor/google/display_safety/service/ivi/ds_common.mk)
+$(call inherit-product, packages/services/display_safety/service/ivi/ds_common.mk)
 
 # Load IVI packages and configs
 LOCAL_VHAL_PRODUCT_PACKAGE := android.hardware.automotive.vehicle@V1-sdv-emulator-service
+
 include device/google/sdv/sdv_ivi_cf/sdv_ivi_cf.mk
 
 PRODUCT_PACKAGES += \
@@ -29,7 +30,7 @@ PRODUCT_PACKAGES += \
 # Include the`launch_cvd --config auto_ds` option.
 $(call soong_config_append,cvd,launch_configs,cvd_config_auto_ds.json)
 
-PRODUCT_NAME := sdv_ivi_ds_cf
+PRODUCT_NAME := sdv_ivi_cf_ds
 PRODUCT_DEVICE := sdv_ivi_cf
 PRODUCT_BRAND := Google
-PRODUCT_MODEL := SDV-IVI_cf_x86_64 Display Safety
+PRODUCT_MODEL := SDV-IVI CF Display Safety
