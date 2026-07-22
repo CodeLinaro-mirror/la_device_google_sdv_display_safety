@@ -15,19 +15,11 @@
 #
 
 
-# Include Display Safety packages and configs
-$(call inherit-product, packages/services/display_safety/service/ivi/ds_common.mk)
+#
+# DEPRECATED: sdv_ivi_cf_ds is deprecated and will be removed soon.
+# Please use sdv_ivi_cf instead.
+# b/510265107: sdv_ivi_cf will be updated to aosp_cf_x86_64_auto_sdv
 
-# Load IVI packages and configs
-LOCAL_VHAL_PRODUCT_PACKAGE := android.hardware.automotive.vehicle@V1-sdv-emulator-service
+$(warning `sdv_ivi_cf_ds` is now deprecated and will be removed soon. Please use `sdv_ivi_cf` instead.)
 
-include device/google/sdv/sdv_ivi_cf/sdv_ivi_cf.mk
-
-PRODUCT_PACKAGES += \
-    vvmconfig.example
-
-
-PRODUCT_NAME := sdv_ivi_cf_ds
-PRODUCT_DEVICE := sdv_ivi_cf
-PRODUCT_BRAND := Google
-PRODUCT_MODEL := SDV-IVI CF Display Safety
+$(call inherit-product, device/google/sdv/sdv_ivi_cf/sdv_ivi_cf.mk)
