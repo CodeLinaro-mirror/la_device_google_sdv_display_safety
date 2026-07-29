@@ -23,3 +23,6 @@
 $(warning `sdv_ivi_cf_ds` is now deprecated and will be removed soon. Please use `sdv_ivi_cf` instead.)
 
 $(call inherit-product, device/google/sdv/sdv_ivi_cf/sdv_ivi_cf.mk)
+
+# TODO(b/354927775): Remove this after the bug is resolved
+PRODUCT_DEVICE := sdv_ivi_cf_ds
